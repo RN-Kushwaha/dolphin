@@ -53,7 +53,7 @@ If you discover any security related issues, please email [support@cruzersoftwar
 
 
 ## Credits
-- [RN Kushwaha](https://github.com/RNKushwaha022)
+- [RN Kushwaha](https://github.com/RN-Kushwaha)
 
 
 ## License
