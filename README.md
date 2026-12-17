@@ -61,5 +61,5 @@ The MIT License (MIT). Please see [License File](https://github.com/CruzerSoftwa
 
 
 ## Buy me a coffee
-<a href='https://www.patreon.com/join/CruzerSoftwares'><img alt='Become a Patron' src='https://s3.amazonaws.com/patreon_public_assets/toolbox/patreon.png' border='0' width='200px' ></a>
+<a href="https://www.buymeacoffee.com/RNkushwaha"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="RNkushwaha" /></a>
 
